@@ -3,7 +3,7 @@ module github.com/crowdstrike/chronicle-intel-bridge
 go 1.27.4
 
 require (
-	github.com/crowdstrike/gofalcon v0.25.0
+	github.com/crowdstrike/gofalcon v0.26.0
 	github.com/go-viper/encoding/ini v0.1.1
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/spf13/cobra v1.10.2
@@ -62,5 +62,4 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	gopkg.in/ini.v1 v1.68.0 // indirect
-	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
