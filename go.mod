@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/crowdstrike/gofalcon v0.25.0
-	github.com/go-viper/encoding/ini v0.1.1
+	github.com/go-viper/encoding/ini v0.2.0
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
